@@ -1,0 +1,1 @@
+The Super Cool Heterogeneous Bitcoin Miner Project
